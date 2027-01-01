@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="IAM para Todos — laboratório educacional de identidade e governança de acessos.">
+  <title>IAM para Todos | Simulador</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-theme="dark">
+
+<header class="top"><div class="brand"><span class="logo">IA</span> IAM PARA TODOS <small>LABORATÓRIO DE IDENTIDADE DIGITAL</small></div><div><span class="tag env">AMBIENTE SIMULADO</span> <button class="secondary" id="theme" onclick="theme()">☀️ Modo claro</button></div></header>
+<div id="loading" class="login"><div class="card">Carregando dados do laboratório…</div></div>
+<div id="login" class="login hidden"><div class="card"><div class="eyebrow">Acesso ao laboratório</div><h1>Bem-vindo, analista.</h1><p class="sub">Entre no ambiente fictício de gestão de identidades e acessos.</p><label>Usuário</label><input id="usr" value="aluno"><label>Senha</label><input id="pwd" type="password" value="iam123"><p id="err" class="bad hidden">Usuário ou senha inválidos.</p><button style="width:100%;margin-top:14px" onclick="login()">Entrar no simulador →</button><p class="tiny muted">Acesso demonstrativo: aluno / iam123</p></div></div>
+<div id="app" class="layout hidden"><aside><button class="nav active" data-p="home" onclick="go('home')">▦ Visão geral</button><button class="nav" data-p="missions" onclick="go('missions')">✉ Central de missões</button><button class="nav" data-p="identities" onclick="go('identities')">♙ Identidades</button><button class="nav" data-p="directory" onclick="go('directory')">▤ Diretório</button><button class="nav" data-p="reports" onclick="go('reports')">▥ Governança e relatórios</button><button class="nav" data-p="audit" onclick="go('audit')">◷ Auditoria</button><button class="nav" data-p="help" onclick="go('help')">ⓘ Base de conhecimento</button><button class="nav" onclick="logout()">⇥ Encerrar sessão</button></aside><main id="view"></main></div>
+<script src="./js/app.js"></script>
+</body>
+</html>

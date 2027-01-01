@@ -1,0 +1,126 @@
+{
+  "identities": [
+    {
+      "id": "1001",
+      "name": "Mariana Oliveira",
+      "dept": "Financeiro",
+      "role": "Analista Financeiro",
+      "level": "Júnior",
+      "status": "Ativo",
+      "perms": [
+        "Consultar relatórios financeiros",
+        "Lançar despesas"
+      ]
+    },
+    {
+      "id": "1002",
+      "name": "Rafael Costa",
+      "dept": "RH",
+      "role": "Analista de RH",
+      "level": "Sênior",
+      "status": "Ativo",
+      "perms": [
+        "Consultar cadastro de colaboradores",
+        "Editar cadastro de colaboradores",
+        "Consultar folha"
+      ]
+    },
+    {
+      "id": "1003",
+      "name": "Camila Santos",
+      "dept": "Operações",
+      "role": "Supervisor de Operação",
+      "level": "N/A",
+      "status": "Ativo",
+      "perms": [
+        "Consultar escala",
+        "Aprovar ajustes de escala",
+        "Editar ponto"
+      ]
+    },
+    {
+      "id": "1004",
+      "name": "Pedro Almeida",
+      "dept": "Planejamento",
+      "role": "Analista de Planejamento",
+      "level": "Júnior",
+      "status": "Ativo",
+      "perms": [
+        "Consultar indicadores",
+        "Editar previsões"
+      ]
+    },
+    {
+      "id": "1005",
+      "name": "Juliana Ribeiro",
+      "dept": "IAM",
+      "role": "Analista IAM",
+      "level": "N/A",
+      "status": "Ativo",
+      "perms": [
+        "Consultar identidades",
+        "Gerenciar grupos",
+        "Administrar permissões globais"
+      ]
+    },
+    {
+      "id": "1006",
+      "name": "André Martins",
+      "dept": "Financeiro",
+      "role": "Analista Financeiro",
+      "level": "Sênior",
+      "status": "Inativo",
+      "perms": []
+    }
+  ],
+  "permissions": [
+    "Consultar relatórios financeiros",
+    "Lançar despesas",
+    "Aprovar pagamentos",
+    "Consultar cadastro de colaboradores",
+    "Editar cadastro de colaboradores",
+    "Consultar folha",
+    "Consultar indicadores",
+    "Editar previsões",
+    "Consultar escala",
+    "Aprovar ajustes de escala",
+    "Editar ponto",
+    "Consultar identidades",
+    "Gerenciar grupos",
+    "Administrar permissões globais"
+  ],
+  "missions": [
+    {
+      "kind": "Promoção de senioridade",
+      "title": "Atualização de perfil após promoção",
+      "desc": "Mariana Oliveira foi promovida de Analista Financeira Júnior para Sênior. Atualize a identidade e revise as permissões.",
+      "id": "1001",
+      "protocol": "CH-2027-0101",
+      "hint": "Localize a matrícula 1001, altere a senioridade para Sênior e confira o RBAC."
+    },
+    {
+      "kind": "Mudança de setor",
+      "title": "Movimentação interna",
+      "desc": "Pedro Almeida foi transferido de Planejamento para Financeiro. Atualize a função e remova os acessos antigos que não são necessários.",
+      "id": "1004",
+      "protocol": "CH-2027-0102",
+      "hint": "Altere para Analista Financeiro e remova Consultar indicadores e Editar previsões."
+    },
+    {
+      "kind": "Privilégio mínimo",
+      "title": "Revisão de acesso excessivo",
+      "desc": "Camila Santos, Supervisora de Operação, possui permissão para editar ponto. Verifique e corrija a divergência.",
+      "id": "1003",
+      "protocol": "CH-2027-0103",
+      "hint": "A permissão Editar ponto deve ser removida."
+    },
+    {
+      "kind": "Escopo sensível de IAM",
+      "title": "Revisão de privilégios administrativos",
+      "desc": "Juliana Ribeiro possui permissão administrativa global além do escopo necessário. Analise e remova o privilégio excessivo.",
+      "id": "1005",
+      "protocol": "CH-2027-0104",
+      "hint": "Remova Administrar permissões globais e mantenha os acessos necessários."
+    }
+  ]
+}
