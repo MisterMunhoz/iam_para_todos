@@ -90,3 +90,6 @@ Substitua `<URL_DO_SEU_REPOSITORIO>` pela URL do repositório criado no GitHub, 
 ## Dados e privacidade
 
 O protótipo utiliza exclusivamente identidades fictícias. Não inclua dados pessoais reais no arquivo `data/seed.json`.
+
+# iam_para_todos
+Este é um simulador de gerenciamento de identidade e acessos, tendo como objetivo apenas uso pedagógico
