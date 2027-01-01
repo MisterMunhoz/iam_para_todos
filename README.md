@@ -11,7 +11,7 @@ Protótipo educacional de um laboratório fictício de IAM/IGA. O estudante atua
 
 ## Como executar
 
-O projeto carrega os dados por `fetch()`. Por isso, não abra `index.html` diretamente com `file://`. Execute por um servidor HTTP local:
+O projeto carrega os dados por `fetch()`. Por isso, não abrir `index.html` diretamente com `file://`. Execute por um servidor HTTP local:
 
 ### Python
 
@@ -72,24 +72,10 @@ iam-para-todos-v0.1/
 - O conjunto de missões e as validações são didáticos e ainda serão ampliados.
 - A pasta `assets/` está reservada para recursos visuais futuros.
 
-## Git — primeiro envio
-
-Na raiz do projeto:
-
-```bash
-git init
-git add .
-git commit -m "chore: adiciona prototipo inicial do IAM para Todos v0.1"
-git branch -M main
-git remote add origin <URL_DO_SEU_REPOSITORIO>
-git push -u origin main
-```
-
-Substitua `<URL_DO_SEU_REPOSITORIO>` pela URL do repositório criado no GitHub, GitLab ou outro provedor.
 
 ## Dados e privacidade
 
-O protótipo utiliza exclusivamente identidades fictícias. Não inclua dados pessoais reais no arquivo `data/seed.json`.
+O protótipo utiliza exclusivamente identidades fictícias. Não incluimos dados pessoais reais no arquivo `data/seed.json`.
 
 # iam_para_todos
 Este é um simulador de gerenciamento de identidade e acessos, tendo como objetivo apenas uso pedagógico
